@@ -47,6 +47,7 @@ M.default = {
 M.night = {
   bg = "#1a1b26",
   bg_dark = "#16161e",
+  bg_highlight = "#292e42",
 }
 M.day = M.night
 
